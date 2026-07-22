@@ -65,10 +65,4 @@ python src/td_tfidf.py ^
 
 In the code, `JIEBA_score030` corresponds to the paper setting **TD-TF-IDF uniform030**, i.e., the four category evidence scores are appended to the TF-IDF vector with a fixed weight of `0.30`.
 
-## Data Availability
 
-The repository does not include the original geological reports or the paragraph dataset. Please place the prepared, desensitized paragraph-level split files under `data/splits/`, or specify a custom path using `--data-root`.
-
-## Outputs
-
-Experiment outputs are written to `outputs/` by default. The output directory is ignored by Git to keep the repository source-only.
